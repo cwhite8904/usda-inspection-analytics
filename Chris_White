@@ -1,1 +1,10 @@
 data/raw/.gitkeep
+data/processed/.gitkeep
+data/results/.gitkeep
+notebooks/.gitkeep
+src/.gitkeep
+images/.gitkeep
+dashboard/.gitkeep
+
+
+
